@@ -26,7 +26,7 @@ Jekyll site on GitHub Pages. **Anything merged to `master` is live within a minu
 npm install            # once
 npx playwright install chromium   # once
 npm test               # tool tests
-bundle exec jekyll build && bundle exec ruby -Itest test/test_site.rb   # site tests
+bundle exec jekyll build && ruby -Itest test/test_site.rb   # site tests
 ```
 
 ## Tools on this site

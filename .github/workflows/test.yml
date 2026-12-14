@@ -20,7 +20,7 @@ jobs:
       - name: Build
         run: bundle exec jekyll build
       - name: Site tests
-        run: bundle exec ruby -Itest test/test_site.rb
+        run: ruby -Itest test/test_site.rb
 
   tools:
     name: Tool pages pass browser tests
