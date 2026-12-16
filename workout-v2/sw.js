@@ -1,6 +1,6 @@
 /* Offline cache for /workout-v2/ only. It never touches the rest of the site.
    Bump VERSION whenever index.html changes so phones pick up the new page. */
-var VERSION = 'workout-v2-2026-12-14-1';
+var VERSION = 'workout-v2-2026-12-16-1';
 var CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 var FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 

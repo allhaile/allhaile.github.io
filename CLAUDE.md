@@ -34,7 +34,7 @@ bundle exec jekyll build && ruby -Itest test/test_site.rb   # site tests
 | Path | What | Storage key |
 |---|---|---|
 | `/workout/` | 4 Week Program timer (live, frozen) | `wprog-v3` |
-| `/workout-v2/` | Next version: offline, swaps, ski days, backups | `workout-v2-data` (reads `wprog-v3` once) |
+| `/workout-v2/` | Next version: Upper/Lower daily, reps per set, monthly consistency, offline, swaps, backups | `workout-v2-data` (reads `wprog-v3` once) |
 | `/rally/` | Little Lion Rally game | |
 | `/photo-layout/` | Photo layout maker | |
 

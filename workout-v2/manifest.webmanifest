@@ -1,7 +1,7 @@
 {
   "name": "Workout",
   "short_name": "Workout",
-  "description": "4 week strength program timer and log",
+  "description": "Upper and lower strength timer, reps log and monthly consistency",
   "start_url": "./?src=home",
   "scope": "./",
   "display": "standalone",
