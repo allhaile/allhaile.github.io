@@ -31,6 +31,8 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - CLAUDE.md
+  - test
 
 collections:
   posts:

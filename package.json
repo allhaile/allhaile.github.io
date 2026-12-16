@@ -1,0 +1,11 @@
+{
+  "name": "haileshavers-site-tests",
+  "private": true,
+  "description": "Browser tests for the tool pages. Not part of the published site.",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}
